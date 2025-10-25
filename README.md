@@ -1,0 +1,1 @@
+a small serverside mod for my server, allows "reversing" stonecutter recipes - turns slabs and stairs into original block
